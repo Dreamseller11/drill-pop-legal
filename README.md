@@ -4,11 +4,13 @@ DRILL POP! 드릴팝(`com.dreamseller.drillpop`)의 Google Play Console·AdMob �
 
 - `index.html` — 앱 소개 및 운영자 정보
 - `privacy.html` — 개인정보처리방침 (시행일 2026-12-23)
+- `terms.html` — 서비스 이용약관 (시행일 2026-12-23)
 
 ## GitHub Pages
 
 - https://dreamseller11.github.io/drill-pop-legal/
 - https://dreamseller11.github.io/drill-pop-legal/privacy.html
+- https://dreamseller11.github.io/drill-pop-legal/terms.html
 
 ## app-ads.txt (나중에)
 
